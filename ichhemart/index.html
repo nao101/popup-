@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ichhemart</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="top">
+    <button id="menuBtn" class="ic" aria-label="Open menu">☰</button>
+    <img class="logo-img" src="images/logo.svg" alt="Ichhemart">
+    <div class="icons">
+      <button class="ic" id="wishBtn" aria-label="Wishlist">♡</button>
+      <button class="ic" id="cartBtn" aria-label="Cart">🛍</button>
+    </div>
+  </div>
+  <div class="search"><span>🔍</span><input id="q" placeholder="Search for products" aria-label="Search for products"></div>
+</header>
+
+<div class="hero">
+  <div>
+    <div class="tag">ICHHEMART</div>
+    <h1>Jewellery<br>Collection</h1>
+    <small>TIMELESS • ELEGANT • EVERYDAY</small><br><br>
+    <a class="btn" href="#shop">Shop Now</a>
+  </div>
+</div>
+
+<span id="shop"></span>
+
+<div class="note">For adults 18+ only. Pods contain nicotine, which is a highly addictive substance.</div>
+<footer>© Ichhemart. Order by WhatsApp or from the cart.</footer>
+
+<a class="wa" id="wa" href="https://wa.me/8801000000000" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer" aria-label="Menu">
+  <div class="dh"><img class="logo-img" src="images/logo.svg" alt="Ichhemart"><button id="dx" class="ic" aria-label="Close menu">✕</button></div>
+  <div class="tabs"><button class="on" data-tab="c">CATEGORIES</button><button data-tab="m">MENU</button></div>
+  <div class="dl" id="dl"></div>
+  <div class="dn">For adults 18+ only. This product contains nicotine, which is a highly addictive substance.</div>
+</aside>
+
+<div class="popup" id="popup" role="dialog" aria-label="Special offer">
+  <div class="ad">
+    <button class="x" id="px" aria-label="Close ad">✕</button>
+    <img class="big" src="images/popup.svg" alt="">
+    <h3>Eid Jewellery Sale</h3>
+    <p>Get 15% off on all jewellery. Limited time only.</p>
+    <a class="go" href="#shop" id="pgo">Shop now</a>
+    <div class="bar" id="bar"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
